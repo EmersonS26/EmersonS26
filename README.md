@@ -2,7 +2,7 @@
 🚀 Bem vindo ao meu perfil no Github!
 
 - 💻 SRE Intern
-- ⚡Cursando Graduação: Tecnologia em Segurança Cibernética
+- ⚡Cursando Graduação: Tecnologia em Segurança Cibernética - 4° Semestre
 - 🌱 Técnico em informática para Internet
 - 🔬🐞 Entusiasta de Qualidade de Software (QA) nas horas vagas
 - 📫 Como me contatar: emersondirectx@gmail.com

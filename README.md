@@ -4,7 +4,7 @@
 
   # Emerson Santana <code>&lt;/&gt;</code>
 
-  **• Engenharia de Qualidade e Testes de Software**
+  **SRE • Monitoramento & Observabilidade • Segurança Cibernética**
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=39F7A5&center=true&vCenter=true&width=650&lines=Monitoramento+e+Observabilidade;Zabbix+%7C+Grafana+%7C+ServiceNow;Sempre+aprendendo+e+evoluindo!" alt="Texto animado">
 
@@ -21,7 +21,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou profissional em formação na área de **SRE e Observabilidade**, atuando com monitoramento de ambientes, suporte operacional e processos de TI e nas horas vagas prático,aprendo e crio testes de sistemas.
+Sou profissional em formação na área de **SRE e Observabilidade**, atuando com monitoramento de ambientes, suporte operacional e processos de TI. Nas horas vagas, estudo e pratico qualidade de software.
 
 - 💻 **Atuação:** Estagiário de Monitoramento e Observabilidade (SRE).
 - 📡 **Monitoramento:** Zabbix e Grafana.
@@ -55,10 +55,13 @@ Sou profissional em formação na área de **SRE e Observabilidade**, atuando co
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmersonS26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas">
 </div>
 
-## 🐍 Atividade de contribuições
+## 🌌 Atividade de contribuições 3D
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Gráfico 3D de contribuições do GitHub">
+  <a href="https://github.com/EmersonS26">
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Gráfico 3D animado de contribuições do GitHub em tema noturno colorido">
+  </a>
+  <sub>Visualização 3D com animação de cores, radar de atividades e resumo das contribuições.</sub>
 </div>
 
 ## 🎯 Foco de desenvolvimento
@@ -70,7 +73,6 @@ Sou profissional em formação na área de **SRE e Observabilidade**, atuando co
 | 📡 **SRE & Observabilidade** | Monitoramento, análise de alertas e visualização de métricas |
 | 🧪 **Qualidade (QA)** | Testes de software e qualidade de entregas |
 | ⚙️ **Automação** | Scripts e melhoria de tarefas operacionais |
-
 
 </div>
 

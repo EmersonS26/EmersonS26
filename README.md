@@ -10,15 +10,6 @@
 
   <br>
 
-  <img src="https://img.shields.io/badge/QA-QUALITY_ASSURANCE-8B5CF6?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Quality Assurance">
-  <img src="https://img.shields.io/badge/TESTING-MANUAL_TESTS-2563EB?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Testes manuais">
-  <img src="https://img.shields.io/badge/TESTING-AUTOMATION_TESTS-2563EB?style=for-the-badge&logo=testinglibrary&logoColor=green" alt="Testes Automatizados">
-  <img src="https://img.shields.io/badge/JIRA-TEST_MANAGEMENT-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
-  <img src="https://img.shields.io/badge/TRELLO-AGILE_BOARD-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Trello">
-  <img src="https://img.shields.io/badge/PLAYWRIGHT-LEARNING-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">
-
-  <br><br>
-
   <a href="https://www.linkedin.com/in/emerson-neves-ciber/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
@@ -35,11 +26,25 @@
     <img src="https://img.shields.io/badge/NOTION-DESAFIO_T%C3%89CNICO-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Desafio Técnico QA — Notion">
   </a>
 
+  <h3>🧾 Desafio Técnico — Lacrei Saúde | QA</h3>
+
+  <p>
+    Documentação do desafio técnico de Quality Assurance realizado para a Lacrei Saúde.<br>
+    Registro da abordagem adotada para analisar o cenário proposto e organizar a solução.<br>
+    Centralização da documentação e dos materiais do desafio no Notion.
+  </p>
+
   <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-PORTF%C3%93LIO_QA-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio QA — SauceDemo">
   </a>
 
-  <p><sub>Desafio técnico QA documentado no Notion • Projeto de testes manuais SauceDemo no GitHub</sub></p>
+  <h3>🧪 Projeto — SauceDemo | Testes Manuais</h3>
+
+  <p>
+    Estruturação de repositório de QA com escopo, plano de teste, progresso e evidências.<br>
+    Elaboração e execução de caso de teste de login com pré-condições, dados, passos e resultados esperado/obtido.<br>
+    Documentação dos resultados e evidências no GitHub.
+  </p>
 
 </div>
 
@@ -98,20 +103,6 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 
 </div>
-
----
-
-### 🧾 Desafio Técnico — Lacrei Saúde | QA
-
-- Documentação do desafio técnico de Quality Assurance realizado para a Lacrei Saúde.
-- Registro da abordagem adotada para analisar o cenário proposto e organizar a solução.
-- Centralização da documentação e dos materiais do desafio no Notion.
-
-### 🧪 Projeto — SauceDemo | Testes Manuais
-
-- Estruturação de repositório de QA com escopo, plano de teste, progresso e evidências.
-- Elaboração e execução de caso de teste de login com pré-condições, dados, passos e resultados esperado/obtido.
-- Documentação dos resultados e evidências no GitHub.
 
 ## 💼 Experiência que agrega ao QA
 

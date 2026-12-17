@@ -52,8 +52,9 @@ Sou profissional de TI em transição e desenvolvimento na área de **Quality As
 Minha experiência em Monitoramento e Observabilidade fortaleceu competências importantes para QA: investigação de incidentes, validação de mudanças, análise de comportamento esperado x obtido, rastreabilidade e atenção a ambientes críticos com foco em SLA.
 
 - 🔎 **Foco atual:** Qualidade de Software, Testes Funcionais e Não-Funcionais.
-- 🧩 **Prática:** cenários, casos de teste, testes funcionais e evidências.
-- 📋 **Gestão:** Jira (prática pessoal), Trello, Scrum e Kanban.
+- 🧩 **Prática:** cenários, casos de teste, testes manuais e automatizados e evidências.
+- 📋 **Gestão:** Jira (prática pessoal), Trello 
+- Scrum e Kanban.
 - 🚀 **Próximo passo:** automação de testes com Playwright + JavaScript/TypeScript (em estudo).
 - 💼 **Experiência complementar:** SRE, monitoramento, incidentes e mudanças.
 - 🎓 **Formação:** Tecnologia em Segurança Cibernética — 4º semestre.

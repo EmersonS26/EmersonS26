@@ -95,8 +95,6 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 - Registro da abordagem adotada para analisar o cenário proposto e organizar a solução.
 - Centralização da documentação e dos materiais do desafio no Notion.
 
-[![Ver desafio técnico no Notion](https://img.shields.io/badge/NOTION-VER_DESAFIO_T%C3%89CNICO-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)
-
 ### 🧪 Projeto — SauceDemo | Testes Manuais
 
 - Estruturação de repositório de QA com escopo, plano de teste, progresso e evidências.

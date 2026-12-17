@@ -28,3 +28,12 @@
 <div>
   <a href="https://www.linkedin.com/in/emerson-neves-ciber/" target="_blank"><img height="50em" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
 </div>
+
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmersonS26/EmersonS26/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EmersonS26/EmersonS26/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/EmersonS26/EmersonS26/output/github-contribution-grid-snake.svg" />
+</picture>

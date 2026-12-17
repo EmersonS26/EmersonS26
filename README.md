@@ -4,9 +4,9 @@
 
   # Emerson Santana
 
-  **QA | Analista de Qualidade de Software Júnior | Testes Manuais & Automatizados | IA Aplicada a testes**
+  **QA | Analista de Qualidade de Software Júnior | Testes Manuais & Automatizados | IA Aplicada a Testes**
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=8B5CF6&center=true&vCenter=true&width=760&lines=Quality+Assurance+%7C+Software+Testing;Testes+Manuais+|+Testes+Automatizados%7C+Casos+de+Teste+%7C+Evid%C3%AAncias;IA+Aplicada+a+testes" alt="Apresentação animada">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=8B5CF6&center=true&vCenter=true&width=760&lines=Quality+Assurance+%7C+Software+Testing;Testes+Manuais+|+Testes+Automatizados%7C+Casos+de+Teste+%7C+Evid%C3%AAncias;IA+Aplicada+a+Testes" alt="Apresentação animada">
 
   <br>
 
@@ -47,7 +47,7 @@
 
 ## 🧪 Sobre mim
 
-Sou profissional de TI em transição e desenvolvimento na área de **Quality Assurance (QA)**, com foco em testes manuais, análise de requisitos, elaboração de casos de teste, execução, registro de evidências e documentação.
+Sou profissional de TI em transição e desenvolvimento na área de **Quality Assurance (QA)**, com foco em testes manuais e automatizados,utilização de ia para testes(claude,gpt,gemini) análise de requisitos, elaboração de casos de teste, execução, registro de evidências e documentação.
 
 Minha experiência em Monitoramento e Observabilidade fortaleceu competências importantes para QA: investigação de incidentes, validação de mudanças, análise de comportamento esperado x obtido, rastreabilidade e atenção a ambientes críticos com foco em SLA.
 

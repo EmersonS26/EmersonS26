@@ -19,9 +19,11 @@
 
   <br><br>
 
-  <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing">
-    <img src="[https://img.shields.io/badge/MEU_PORTF%C3%93LIO-QA_MANUAL-8B5CF6](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)?style=for-the-badge&logo=github&logoColor=white" alt="Desafio Técnico">
-    <img src="https://img.shields.io/badge/MEU_PORTF%C3%93LIO-QA_MANUAL-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Projeto SauceDemo">
+  <a href="https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe" target="_blank">
+    <img src="https://img.shields.io/badge/NOTION-DESAFIO_T%C3%89CNICO-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Desafio Técnico QA — Notion">
+  </a>
+  <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-PORTF%C3%93LIO_QA-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio QA — SauceDemo">
   </a>
   <a href="https://www.linkedin.com/in/emerson-neves-ciber/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">

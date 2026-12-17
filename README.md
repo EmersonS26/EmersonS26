@@ -14,6 +14,10 @@
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 
+  <a href="mailto:emersondirectx@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
+
 </div>
 
 ---
@@ -141,9 +145,6 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 <div align="center">
   <a href="https://www.linkedin.com/in/emerson-neves-ciber/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:emersondirectx@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
   </a>
 </div>
 

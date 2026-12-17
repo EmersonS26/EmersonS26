@@ -4,7 +4,7 @@
 
   # Emerson Santana
 
-  **QA | Analista de Qualidade de Software Júnior | Testes Manuais**
+  **QA | Analista de Qualidade de Software Júnior | Testes Manuais & Automatizados | IA Aplicada a testes**
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=8B5CF6&center=true&vCenter=true&width=760&lines=Quality+Assurance+%7C+Software+Testing;Testes+Manuais+%7C+Casos+de+Teste+%7C+Evid%C3%AAncias;Evoluindo+em+Automa%C3%A7%C3%A3o+com+Playwright" alt="Apresentação animada">
 
@@ -27,7 +27,7 @@
 
 ---
 
-## 📁 PORTFÓLIO
+## 🧩 PORTFÓLIO DE QA
 
 <div align="center">
 
@@ -64,7 +64,6 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 <div align="center">
 
   <h3>Testes e qualidade</h3>
-  <img src="https://img.shields.io/badge/Manual_Testing-2563EB?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Manual Testing">
   <img src="https://img.shields.io/badge/Functional_Testing-0F766E?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Functional Testing">
   <img src="https://img.shields.io/badge/Test_Cases-7C3AED?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Test Cases">
   <img src="https://img.shields.io/badge/Test_Evidence-475569?style=for-the-badge&logo=files&logoColor=white" alt="Test Evidence">
@@ -78,23 +77,12 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   <h3>Automação e tecnologia</h3>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript em estudo">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 
 </div>
 
 <sub>Playwright e TypeScript aparecem como tecnologias em aprendizado, não como experiência profissional consolidada.</sub>
-
-## 🧩 Portfólio de QA
-
-<div align="center">
-
-  <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=EmersonS26&repo=Portfolio-Qa-Manual-Testing&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Projeto Portfolio QA Manual Testing">
-  </a>
-
-</div>
 
 **Projeto atual — SauceDemo | Testes Manuais**
 

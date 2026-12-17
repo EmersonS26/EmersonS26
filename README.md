@@ -74,6 +74,11 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 
+  <h3>Inteligência Artificial aplicada ao QA</h3>
+  <img src="https://img.shields.io/badge/Claude-ANTHROPIC-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/ChatGPT-OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Gemini-GOOGLE-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+
   <h3>Automação e tecnologia</h3>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
@@ -84,7 +89,15 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 
 <sub>Playwright e TypeScript aparecem como tecnologias em aprendizado, não como experiência profissional consolidada.</sub>
 
-**Projeto atual — SauceDemo | Testes Manuais**
+### 🧾 Desafio Técnico — Lacrei Saúde | QA
+
+- Documentação do desafio técnico de Quality Assurance realizado para a Lacrei Saúde.
+- Registro da abordagem adotada para analisar o cenário proposto e organizar a solução.
+- Centralização da documentação e dos materiais do desafio no Notion.
+
+[![Ver desafio técnico no Notion](https://img.shields.io/badge/NOTION-VER_DESAFIO_T%C3%89CNICO-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)
+
+### 🧪 Projeto — SauceDemo | Testes Manuais
 
 - Estruturação de repositório de QA com escopo, plano de teste, progresso e evidências.
 - Elaboração e execução de caso de teste de login com pré-condições, dados, passos e resultados esperado/obtido.

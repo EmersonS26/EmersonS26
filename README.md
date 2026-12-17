@@ -4,16 +4,16 @@
 
   # Emerson Santana <code>&lt;/&gt;</code>
 
-  **SRE • Monitoramento & Observabilidade • Segurança Cibernética**
+  **SRE • Engenharia e Qualidade de Testes de Software**
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=39F7A5&center=true&vCenter=true&width=650&lines=Monitoramento+e+Observabilidade;Zabbix+%7C+Grafana+%7C+ServiceNow;Sempre+aprendendo+e+evoluindo!" alt="Texto animado">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=39F7A5&center=true&vCenter=true&width=650&lines=Engenharia+de+Qualidade+e+Testes+de+Software;Zabbix+%7C+Grafana+%7C+ServiceNow;Sempre+aprendendo+e+evoluindo!" alt="Texto animado">
 
   <br>
-
+  
+  <img src="https://img.shields.io/badge/QA-Quality_Assurance-8A2BE2?style=for-the-badge" alt="QA">
   <img src="https://img.shields.io/badge/SRE-Monitoramento-00C7B7?style=for-the-badge&logo=grafana&logoColor=white" alt="SRE">
   <img src="https://img.shields.io/badge/Observabilidade-Zabbix-red?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix">
   <img src="https://img.shields.io/badge/Grafana-Dashboards-orange?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
-  <img src="https://img.shields.io/badge/QA-Quality_Assurance-8A2BE2?style=for-the-badge" alt="QA">
 
 </div>
 

@@ -1,85 +1,116 @@
 <div align="center">
 
-  <img src="https://github.com/EmersonS26.png" width="150" style="border-radius: 50%;" alt="Avatar de Emerson Santana">
+  <img src="https://github.com/EmersonS26.png" width="145" alt="Avatar de Emerson Santana">
 
-  # Emerson Santana <code>&lt;/&gt;</code>
+  # Emerson Santana das Neves
 
-  **• Engenharia de Qualidade e Testes de Software • SRE**
+  **QA | Analista de Qualidade de Software Júnior | Testes Manuais**
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=39F7A5&center=true&vCenter=true&width=650&lines=Engenharia+de+Qualidade+e+Testes+de+Software;Zabbix+%7C+Grafana+%7C+ServiceNow;Sempre+aprendendo+e+evoluindo!" alt="Texto animado">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=8B5CF6&center=true&vCenter=true&width=760&lines=Quality+Assurance+%7C+Software+Testing;Testes+Manuais+%7C+Casos+de+Teste+%7C+Evid%C3%AAncias;Evoluindo+em+Automa%C3%A7%C3%A3o+com+Playwright" alt="Apresentação animada">
 
   <br>
-  
-  <img src="https://img.shields.io/badge/QA-Quality_Assurance-8A2BE2?style=for-the-badge" alt="QA">
-  <img src="https://img.shields.io/badge/SRE-Monitoramento-00C7B7?style=for-the-badge&logo=grafana&logoColor=white" alt="SRE">
-  <img src="https://img.shields.io/badge/Observabilidade-Zabbix-red?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix">
-  <img src="https://img.shields.io/badge/Grafana-Dashboards-orange?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
+
+  <img src="https://img.shields.io/badge/QA-QUALITY_ASSURANCE-8B5CF6?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Quality Assurance">
+  <img src="https://img.shields.io/badge/TESTING-MANUAL_TESTS-2563EB?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Testes manuais">
+  <img src="https://img.shields.io/badge/JIRA-TEST_MANAGEMENT-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/TRELLO-AGILE_BOARD-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Trello">
+  <img src="https://img.shields.io/badge/PLAYWRIGHT-LEARNING-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">
+
+  <br><br>
+
+  <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing">
+    <img src="https://img.shields.io/badge/MEU_PORTF%C3%93LIO-QA_MANUAL-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio QA">
+  </a>
+  <a href="https://www.linkedin.com/in/emerson-neves-ciber/">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 🧪 Sobre mim
 
-Sou profissional em formação na área de **SRE e Observabilidade**, atuando com monitoramento de ambientes, suporte operacional e processos de TI. Nas horas vagas, estudo e pratico qualidade de software.
+Sou profissional de TI em transição e desenvolvimento na área de **Quality Assurance (QA)**, com foco em testes manuais, análise de requisitos, elaboração de casos de teste, execução, registro de evidências e documentação.
 
-- 💻 **Atuação:** Estagiário de Monitoramento e Observabilidade (SRE).
-- 📡 **Monitoramento:** Zabbix e Grafana.
-- 🛠️ **Operações:** ServiceNow — incidentes, tasks e changes.
-- 🔎 **Interesses:** QA, qualidade de software, automação e melhoria contínua.
-- 🎓 **Graduação:** Tecnologia em Segurança Cibernética — 4º semestre.
-- 🌱 **Formação:** Técnico em Informática para Internet.
+Minha experiência em Monitoramento e Observabilidade fortaleceu competências importantes para QA: investigação de incidentes, validação de mudanças, análise de comportamento esperado x obtido, rastreabilidade e atenção a ambientes críticos com foco em SLA.
+
+- 🔎 **Foco atual:** Qualidade de Software e Testes Manuais.
+- 🧩 **Prática:** cenários, casos de teste, testes funcionais e evidências.
+- 📋 **Gestão:** Jira (prática pessoal), Trello, Scrum e Kanban.
+- 🚀 **Próximo passo:** automação de testes com Playwright + JavaScript/TypeScript (em estudo).
+- 💼 **Experiência complementar:** SRE, monitoramento, incidentes e mudanças.
+- 🎓 **Formação:** Tecnologia em Segurança Cibernética — 4º semestre.
 - 📫 **Contato:** [emersondirectx@gmail.com](mailto:emersondirectx@gmail.com).
 
-## 🧰 Tecnologias e ferramentas
+## 🧰 QA toolkit
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/Zabbix-Dashboard-red?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix">
-  <img src="https://img.shields.io/badge/Grafana-Observability-orange?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
-  <img src="https://img.shields.io/badge/ServiceNow-ITSM-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow">
-  <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook">
-  <br><br>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Java-EA2D2E?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <h3>Testes e qualidade</h3>
+  <img src="https://img.shields.io/badge/Manual_Testing-2563EB?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Manual Testing">
+  <img src="https://img.shields.io/badge/Functional_Testing-0F766E?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Functional Testing">
+  <img src="https://img.shields.io/badge/Test_Cases-7C3AED?style=for-the-badge&logo= todoist&logoColor=white" alt="Test Cases">
+  <img src="https://img.shields.io/badge/Test_Evidence-475569?style=for-the-badge&logo=files&logoColor=white" alt="Test Evidence">
+
+  <h3>Gestão e colaboração</h3>
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
+  <img src="https://img.shields.io/badge/Trello-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Trello">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+
+  <h3>Automação e tecnologia</h3>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript em estudo">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 
 </div>
 
-## 📊 Estatísticas do GitHub
+<sub>Playwright e TypeScript aparecem como tecnologias em aprendizado, não como experiência profissional consolidada.</sub>
+
+## 🧩 Portfólio de QA
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=EmersonS26&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmersonS26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas">
+
+  <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=EmersonS26&repo=Portfolio-Qa-Manual-Testing&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Projeto Portfolio QA Manual Testing">
+  </a>
+
 </div>
 
-## 🌌 Atividade de contribuições 3D
+**Projeto atual — SauceDemo | Testes Manuais**
+
+- Estruturação de repositório de QA com escopo, plano de teste, progresso e evidências.
+- Elaboração e execução de caso de teste de login com pré-condições, dados, passos e resultados esperado/obtido.
+- Documentação dos resultados e evidências no GitHub.
+
+## 💼 Experiência que agrega ao QA
+
+- **T-Systems — Monitoramento e Observabilidade SRE:** investigação de incidentes, validação de mudanças, documentação técnica, evidências e análise de resultados.
+- **AFIP — Infraestrutura de TI:** suporte técnico, análise de conectividade, priorização de chamados e foco em SLA.
+- **IBM Academy:** projetos com HTML, CSS, JavaScript, Python e MySQL, utilizando Scrum e Dailies.
+
+## 📊 GitHub em atividade
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EmersonS26&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmersonS26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas">
+</div>
+
+## 🌌 Contribuições 3D
 
 <div align="center">
   <a href="https://github.com/EmersonS26">
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Gráfico 3D animado de contribuições do GitHub em tema noturno colorido">
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Gráfico 3D de contribuições do GitHub">
   </a>
-  <sub>Visualização 3D com animação de cores, radar de atividades e resumo das contribuições.</sub>
-</div>
-
-## 🎯 Foco de desenvolvimento
-
-<div align="center">
-
-| Área | O que estou desenvolvendo |
-|:---:|:---|
-| 📡 **SRE & Observabilidade** | Monitoramento, análise de alertas e visualização de métricas |
-| 🧪 **Qualidade (QA)** | Testes de software e qualidade de entregas |
-| ⚙️ **Automação** | Scripts e melhoria de tarefas operacionais |
-
 </div>
 
 ## 🤝 Vamos nos conectar?
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/emerson-neves-ciber/" target="_blank">
+  <a href="https://www.linkedin.com/in/emerson-neves-ciber/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:emersondirectx@gmail.com">
@@ -88,5 +119,5 @@ Sou profissional em formação na área de **SRE e Observabilidade**, atuando co
 </div>
 
 <div align="center">
-  <sub>✨ Sempre aprendendo, evoluindo e buscando transformar conhecimento em soluções.</sub>
+  <sub>🧪 Qualidade em cada detalhe. Evolução contínua em cada entrega.</sub>
 </div>

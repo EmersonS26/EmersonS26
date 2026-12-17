@@ -75,9 +75,17 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 
   <h3>Inteligência Artificial aplicada ao QA</h3>
-  <img src="https://img.shields.io/badge/Claude-ANTHROPIC-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
-  <img src="https://img.shields.io/badge/ChatGPT-OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
-  <img src="https://img.shields.io/badge/Gemini-GOOGLE-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  <a href="https://claude.ai/" target="_blank" title="Claude">
+    <img src="https://cdn.simpleicons.org/anthropic/D97757" width="42" height="42" alt="Claude">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://chatgpt.com/" target="_blank" title="ChatGPT">
+    <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="42" height="42" alt="ChatGPT">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://gemini.google.com/" target="_blank" title="Gemini">
+    <img src="https://cdn.simpleicons.org/googlegemini/4285F4" width="42" height="42" alt="Gemini">
+  </a>
 
   <h3>Automação e tecnologia</h3>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">

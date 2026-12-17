@@ -54,7 +54,7 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 - 🔎 **Foco atual:** Qualidade de Software, Testes Funcionais e Não-Funcionais.
 - 🧩 **Prática:** cenários, casos de teste, testes manuais e automatizados e evidências.
 - 📋 **Gestão:** Jira (prática pessoal), Trello 
-- Scrum e Kanban.
+- <img src="https://img.shields.io/badge/AGILE-SCRUM_%26_KANBAN-6B4FBB?style=flat-square&logo=atlassian&logoColor=white" alt="Agile — Scrum e Kanban"/>.
 - 🚀 **Próximo passo:** automação de testes com Playwright + JavaScript/TypeScript (em estudo).
 - 💼 **Experiência complementar:** SRE, monitoramento, incidentes e mudanças.
 - 🎓 **Formação:** Tecnologia em Segurança Cibernética — 4º semestre.

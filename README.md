@@ -50,7 +50,7 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   <h3>Testes e qualidade</h3>
   <img src="https://img.shields.io/badge/Manual_Testing-2563EB?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Manual Testing">
   <img src="https://img.shields.io/badge/Functional_Testing-0F766E?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Functional Testing">
-  <img src="https://img.shields.io/badge/Test_Cases-7C3AED?style=for-the-badge&logo= todoist&logoColor=white" alt="Test Cases">
+  <img src="https://img.shields.io/badge/Test_Cases-7C3AED?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Test Cases">
   <img src="https://img.shields.io/badge/Test_Evidence-475569?style=for-the-badge&logo=files&logoColor=white" alt="Test Evidence">
 
   <h3>Gestão e colaboração</h3>

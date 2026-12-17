@@ -99,8 +99,6 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 
 </div>
 
-<sub>Playwright e TypeScript aparecem como tecnologias em aprendizado, não como experiência profissional consolidada.</sub>
-
 ### 🧾 Desafio Técnico — Lacrei Saúde | QA
 
 - Documentação do desafio técnico de Quality Assurance realizado para a Lacrei Saúde.

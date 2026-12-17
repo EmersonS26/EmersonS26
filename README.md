@@ -80,7 +80,7 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   </a>
   &nbsp;&nbsp;
   <a href="https://chatgpt.com/" target="_blank" title="ChatGPT">
-    <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="42" height="42" alt="ChatGPT">
+    <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
   </a>
   &nbsp;&nbsp;
   <a href="https://gemini.google.com/" target="_blank" title="Gemini">

@@ -86,6 +86,10 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   <a href="https://gemini.google.com/" target="_blank" title="Gemini">
     <img src="https://cdn.simpleicons.org/googlegemini/4285F4" width="42" height="42" alt="Gemini">
   </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/features/copilot" target="_blank" title="GitHub Copilot">
+    <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot">
+  </a>
 
   <h3>Automação e tecnologia</h3>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">

@@ -6,7 +6,7 @@
 
   **QA | Analista de Qualidade de Software Júnior | Testes Manuais & Automatizados | IA Aplicada a testes**
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=8B5CF6&center=true&vCenter=true&width=760&lines=Quality+Assurance+%7C+Software+Testing;Testes+Manuais+|+Testes+Automatizados;%7C+Casos+de+Teste+%7C+Evid%C3%AAncias;IA+Aplicada+a+testes" alt="Apresentação animada">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=8B5CF6&center=true&vCenter=true&width=760&lines=Quality+Assurance+%7C+Software+Testing;Testes+Manuais+|+Testes+Automatizados%7C+Casos+de+Teste+%7C+Evid%C3%AAncias;IA+Aplicada+a+testes" alt="Apresentação animada">
 
   <br>
 

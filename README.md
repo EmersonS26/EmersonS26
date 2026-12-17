@@ -4,7 +4,7 @@
 
   # Emerson Santana <code>&lt;/&gt;</code>
 
-  **• Engenharia de Qualidade de Testes de Software • SRE**
+  **• Engenharia de Qualidade e Testes de Software • SRE**
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=39F7A5&center=true&vCenter=true&width=650&lines=Engenharia+de+Qualidade+e+Testes+de+Software;Zabbix+%7C+Grafana+%7C+ServiceNow;Sempre+aprendendo+e+evoluindo!" alt="Texto animado">
 

@@ -119,7 +119,7 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=EmersonS26&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EmersonS26&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmersonS26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas">
 </div>
 
 ## 🌌 Contribuições 3D

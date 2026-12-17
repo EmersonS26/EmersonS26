@@ -1,35 +1,90 @@
-### Olá! Eu me chamo Emerson Santana 👋 
-🚀 Bem vindo ao meu perfil no Github!
+<div align="center">
 
-- 💻 SRE Intern
-- ⚡Cursando Graduação: Tecnologia em Segurança Cibernética - 4° Semestre
-- 🌱 Técnico em informática para Internet (concluido)
-- 🔬🐞 Entusiasta de Qualidade de Software (QA) nas horas vagas
-- 📫 Como me contatar: emersondirectx@gmail.com
+  <img src="https://github.com/EmersonS26.png" width="150" style="border-radius: 50%;" alt="Avatar de Emerson Santana">
 
+  # Emerson Santana <code>&lt;/&gt;</code>
 
+  **SRE • Monitoramento & Observabilidade • Segurança Cibernética**
 
-<div style="display: inline_block"><br>
-  
-<img height="230em" src="https://github-readme-stats.vercel.app/api?username=EmersonS26&show_icons=true&theme=radical">
-<img height="230em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmersonS26&layout=compact&theme=radical"><br>
-  <img align="center" alt="EmersonS26-CSS" height="82em" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="EmersonS26-Python" height="80em" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="EmersonS26-Js" height="80em" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="EmersonS26-HTML" height="80em" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="EmersonS26-CSS" height="80em" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
- 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=39F7A5&center=true&vCenter=true&width=650&lines=Monitoramento+e+Observabilidade;Zabbix+%7C+Grafana+%7C+ServiceNow;Sempre+aprendendo+e+evoluindo!" alt="Texto animado">
+
+  <br>
+
+  <img src="https://img.shields.io/badge/SRE-Monitoramento-00C7B7?style=for-the-badge&logo=grafana&logoColor=white" alt="SRE">
+  <img src="https://img.shields.io/badge/Observabilidade-Zabbix-red?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix">
+  <img src="https://img.shields.io/badge/Grafana-Dashboards-orange?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
+  <img src="https://img.shields.io/badge/QA-Quality_Assurance-8A2BE2?style=for-the-badge" alt="QA">
+
 </div>
 
+---
 
-##
+## 👨‍💻 Sobre mim
 
+Sou profissional em formação na área de **SRE e Observabilidade**, atuando com monitoramento de ambientes, suporte operacional e processos de TI.
 
-<div>
-  <a href="https://www.linkedin.com/in/emerson-neves-ciber/" target="_blank"><img height="50em" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+- 💻 **Atuação:** Estagiário de Monitoramento e Observabilidade (SRE).
+- 📡 **Monitoramento:** Zabbix e Grafana.
+- 🛠️ **Operações:** ServiceNow — incidentes, tasks e changes.
+- 🎓 **Graduação:** Tecnologia em Segurança Cibernética — 4º semestre.
+- 🌱 **Formação:** Técnico em Informática para Internet.
+- 🔎 **Interesses:** QA, qualidade de software, automação e melhoria contínua.
+- 📫 **Contato:** [emersondirectx@gmail.com](mailto:emersondirectx@gmail.com).
+
+## 🧰 Tecnologias e ferramentas
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/Zabbix-Dashboard-red?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix">
+  <img src="https://img.shields.io/badge/Grafana-Observability-orange?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana">
+  <img src="https://img.shields.io/badge/ServiceNow-ITSM-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow">
+  <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook">
+  <br><br>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-EA2D2E?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+
 </div>
 
+## 📊 Estatísticas do GitHub
 
-## 📊 Contribuições 3D
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=EmersonS26&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmersonS26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas">
+</div>
 
-![GitHub Profile 3D Contrib](./profile-3d-contrib/profile-green-animate.svg)
+## 🐍 Atividade de contribuições
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Gráfico 3D de contribuições do GitHub">
+</div>
+
+## 🎯 Foco de desenvolvimento
+
+<div align="center">
+
+| Área | O que estou desenvolvendo |
+|:---:|:---|
+| 📡 **SRE & Observabilidade** | Monitoramento, análise de alertas e visualização de métricas |
+| ⚙️ **Automação** | Scripts e melhoria de tarefas operacionais |
+| 🔐 **Segurança** | Conhecimentos de cibersegurança e boas práticas |
+| 🧪 **Qualidade (QA)** | Testes de software e qualidade de entregas |
+
+</div>
+
+## 🤝 Vamos nos conectar?
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/emerson-neves-ciber/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:emersondirectx@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
+</div>
+
+<div align="center">
+  <sub>✨ Sempre aprendendo, evoluindo e buscando transformar conhecimento em soluções.</sub>
+</div>

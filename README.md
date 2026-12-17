@@ -122,6 +122,16 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EmersonS26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Linguagens mais usadas">
 </div>
 
+## 🐍 Contribuições em movimento
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmersonS26/EmersonS26/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EmersonS26/EmersonS26/output/github-contribution-grid-snake.svg">
+    <img alt="Animação da cobrinha comendo os blocos do gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/EmersonS26/EmersonS26/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</div>
+
 ## 🌌 Contribuições 3D
 
 <div align="center">

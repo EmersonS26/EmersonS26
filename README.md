@@ -58,9 +58,10 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 
 - 🔎 **Foco atual:** Qualidade de Software, Testes Funcionais e Não-Funcionais.
 - 🧩 **Prática:** cenários, casos de teste, testes manuais e automatizados e evidências.
-- 📋 **Gestão:** Jira (prática pessoal), Trello e 🔄 **Agile:** Scrum e Kanban.
-- 🚀 **Próximo passo:** automação de testes com Playwright + JavaScript/TypeScript (em estudo).
-- 💼 **Experiência complementar:** SRE, monitoramento, incidentes e mudanças.
+- 📋 **Gestão:** Jira (prática pessoal), Trello e 
+- 🔄 **Agile:** Scrum e Kanban.
+- 🚀 **Próximo passo:** Aprofundar automação de testes com Playwright + JavaScript/TypeScript (em estudo).
+- 💼 **Experiência complementar:** SRE, monitoramento, gestão de incidentes e changes.
 - 🎓 **Formação:** Tecnologia em Segurança Cibernética — 4º semestre.
 - 📫 **Contato:** [emersondirectx@gmail.com](mailto:emersondirectx@gmail.com).
 
@@ -108,7 +109,7 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 
 - **T-Systems — Monitoramento e Observabilidade SRE:** investigação de incidentes, validação de mudanças, documentação técnica, evidências e análise de resultados.
 - **AFIP — Infraestrutura de TI:** suporte técnico, análise de conectividade, priorização de chamados e foco em SLA.
-- **IBM Academy:** projetos com HTML, CSS, JavaScript, Python e MySQL, utilizando Scrum e Dailies.
+- **IBM Academy:** projetos com HTML, CSS, JavaScript, Python e MySQL, utilizando Scrum e participando de Dailies.
 
 ## 📊 GitHub em atividade
 

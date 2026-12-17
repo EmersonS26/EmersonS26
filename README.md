@@ -96,7 +96,7 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
     <img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot">
   </a>
 
-  <h3>Automação e tecnologia</h3>
+  <h3>Automação e Dados</h3>
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">

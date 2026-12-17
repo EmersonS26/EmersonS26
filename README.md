@@ -99,6 +99,8 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 
 </div>
 
+---
+
 ### 🧾 Desafio Técnico — Lacrei Saúde | QA
 
 - Documentação do desafio técnico de Quality Assurance realizado para a Lacrei Saúde.

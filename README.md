@@ -2,7 +2,7 @@
 
   <img src="https://github.com/EmersonS26.png" width="145" alt="Avatar de Emerson Santana">
 
-  # Emerson Santana das Neves
+  # Emerson Santana
 
   **QA | Analista de Qualidade de Software Júnior | Testes Manuais**
 
@@ -12,6 +12,7 @@
 
   <img src="https://img.shields.io/badge/QA-QUALITY_ASSURANCE-8B5CF6?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Quality Assurance">
   <img src="https://img.shields.io/badge/TESTING-MANUAL_TESTS-2563EB?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Testes manuais">
+  <img src="https://img.shields.io/badge/TESTING-AUTOMATION_TESTS-2563EB?style=for-the-badge&logo=testinglibrary&logoColor=green" alt="Testes Automatizados">
   <img src="https://img.shields.io/badge/JIRA-TEST_MANAGEMENT-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
   <img src="https://img.shields.io/badge/TRELLO-AGILE_BOARD-0079BF?style=for-the-badge&logo=trello&logoColor=white" alt="Trello">
   <img src="https://img.shields.io/badge/PLAYWRIGHT-LEARNING-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright em estudo">
@@ -19,7 +20,8 @@
   <br><br>
 
   <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing">
-    <img src="https://img.shields.io/badge/MEU_PORTF%C3%93LIO-QA_MANUAL-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio QA">
+    <img src="[https://img.shields.io/badge/MEU_PORTF%C3%93LIO-QA_MANUAL-8B5CF6](https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe)?style=for-the-badge&logo=github&logoColor=white" alt="Desafio Técnico">
+    <img src="https://img.shields.io/badge/MEU_PORTF%C3%93LIO-QA_MANUAL-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Projeto SauceDemo">
   </a>
   <a href="https://www.linkedin.com/in/emerson-neves-ciber/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">

@@ -4,7 +4,7 @@
 
   # Emerson Santana <code>&lt;/&gt;</code>
 
-  **SRE • Monitoramento & Observabilidade • Segurança Cibernética**
+  **• Engenharia de Qualidade e Testes de Software**
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=39F7A5&center=true&vCenter=true&width=650&lines=Monitoramento+e+Observabilidade;Zabbix+%7C+Grafana+%7C+ServiceNow;Sempre+aprendendo+e+evoluindo!" alt="Texto animado">
 
@@ -21,14 +21,14 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou profissional em formação na área de **SRE e Observabilidade**, atuando com monitoramento de ambientes, suporte operacional e processos de TI.
+Sou profissional em formação na área de **SRE e Observabilidade**, atuando com monitoramento de ambientes, suporte operacional e processos de TI e nas horas vagas prático,aprendo e crio testes de sistemas.
 
 - 💻 **Atuação:** Estagiário de Monitoramento e Observabilidade (SRE).
 - 📡 **Monitoramento:** Zabbix e Grafana.
 - 🛠️ **Operações:** ServiceNow — incidentes, tasks e changes.
+- 🔎 **Interesses:** QA, qualidade de software, automação e melhoria contínua.
 - 🎓 **Graduação:** Tecnologia em Segurança Cibernética — 4º semestre.
 - 🌱 **Formação:** Técnico em Informática para Internet.
-- 🔎 **Interesses:** QA, qualidade de software, automação e melhoria contínua.
 - 📫 **Contato:** [emersondirectx@gmail.com](mailto:emersondirectx@gmail.com).
 
 ## 🧰 Tecnologias e ferramentas
@@ -68,9 +68,9 @@ Sou profissional em formação na área de **SRE e Observabilidade**, atuando co
 | Área | O que estou desenvolvendo |
 |:---:|:---|
 | 📡 **SRE & Observabilidade** | Monitoramento, análise de alertas e visualização de métricas |
-| ⚙️ **Automação** | Scripts e melhoria de tarefas operacionais |
-| 🔐 **Segurança** | Conhecimentos de cibersegurança e boas práticas |
 | 🧪 **Qualidade (QA)** | Testes de software e qualidade de entregas |
+| ⚙️ **Automação** | Scripts e melhoria de tarefas operacionais |
+
 
 </div>
 

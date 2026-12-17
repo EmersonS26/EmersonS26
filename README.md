@@ -115,7 +115,7 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 - **AFIP — Infraestrutura de TI:** suporte técnico, análise de conectividade, priorização de chamados e foco em SLA.
 - **IBM Academy:** projetos com HTML, CSS, JavaScript, Python e MySQL, utilizando Scrum e participando de Dailies.
 
-## 📊 GitHub em atividade
+## 📊 GitHub Dashboards
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=EmersonS26&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Estatísticas do GitHub">

@@ -136,9 +136,10 @@ Minha experiência em Monitoramento e Observabilidade fortaleceu competências i
 
 <div align="center">
   <a href="https://github.com/EmersonS26">
-    <img src="./profile-3d-contrib/profile-city.svg" width="100%" alt="Gráfico de contribuições 3D em estilo cidade neon">
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Gráfico 3D de contribuições do GitHub">
   </a>
 </div>
+
 ## 🤝 Vamos nos conectar?
 
 <div align="center">

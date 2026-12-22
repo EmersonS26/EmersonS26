@@ -26,10 +26,6 @@
 
 <div align="center">
 
-  <a href="https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe" target="_blank">
-    <img src="https://img.shields.io/badge/NOTION-DESAFIO_T%C3%89CNICO-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Desafio Técnico QA — Notion">
-  </a>
-
   <h3>🧾 Desafio Técnico — Lacrei Saúde | QA</h3>
 
   <p>
@@ -38,8 +34,8 @@
     Centralização da documentação e dos materiais do desafio no Notion.
   </p>
 
-  <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing" target="_blank">
-    <img src="https://img.shields.io/badge/GITHUB-PORTF%C3%93LIO_QA-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio QA — SauceDemo">
+  <a href="https://app.notion.com/p/QA-Lacrei-Sa-de-Desafio-T-cnico-Emerson-4367f84238da81cbb7e4f82a85df2cbe" target="_blank">
+    <img src="https://img.shields.io/badge/NOTION-DESAFIO_T%C3%89CNICO-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Desafio Técnico QA — Notion">
   </a>
 
   <h3>🧪 Projeto — SauceDemo | Testes Manuais</h3>
@@ -49,6 +45,10 @@
     Elaboração e execução de caso de teste de login com pré-condições, dados, passos e resultados esperado/obtido.<br>
     Documentação dos resultados e evidências no GitHub.
   </p>
+
+  <a href="https://github.com/EmersonS26/Portfolio-Qa-Manual-Testing" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-PORTF%C3%93LIO_QA-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio QA — SauceDemo">
+  </a>
 
 </div>
 

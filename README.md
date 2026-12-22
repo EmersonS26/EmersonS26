@@ -18,7 +18,7 @@
   </a>
 
   <a href="https://emersons26.github.io/Site_Portfolio/">
-    <img src="https://img.shields.io/badge/🌐_PORTFÓLIO-ACESSE_AQUI-63D8E6?style=for-the-badge&logoColor=black" alt="Acessar meu site de portfólio">
+    <img src="https://img.shields.io/badge/🌐_SITE.PORTFÓLIO-ACESSE_AQUI-63D8E6?style=for-the-badge&logoColor=black" alt="Acessar meu site de portfólio">
   </a>
 
 </div>

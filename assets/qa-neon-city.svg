@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="470" viewBox="0 0 1500 470" role="img" aria-labelledby="title desc">
+<title id="title">Emerson Santana — QA neon city</title>
+<desc id="desc">Banner futurista em preto, roxo e verde neon, com skyline digital, grade em perspectiva e silhueta geométrica de lobo.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050510"/><stop offset=".55" stop-color="#080b1c"/><stop offset="1" stop-color="#10051f"/></linearGradient>
+  <linearGradient id="neon" x2="0" y2="1"><stop stop-color="#43ffd0"/><stop offset="1" stop-color="#00a86b" stop-opacity=".12"/></linearGradient>
+  <linearGradient id="purple" x2="1" y2="1"><stop stop-color="#f05bff"/><stop offset="1" stop-color="#713cff"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1500" height="470" rx="26" fill="url(#bg)"/>
+<ellipse cx="760" cy="330" rx="650" ry="110" fill="#00e89a" opacity=".13" filter="url(#soft)"/>
+<path d="M0 350 Q260 280 480 345 T950 330 T1500 315 V470 H0Z" fill="#080b18"/>
+<g stroke="#00e6a0" stroke-opacity=".26" stroke-width="1">
+  <path d="M120 450L650 265M250 450L700 265M380 450L750 265M510 450L800 265M640 450L850 265M770 450L900 265M900 450L950 265M1030 450L1000 265M1160 450L1050 265M1290 450L1100 265M1420 450L1150 265"/>
+  <path d="M100 430H1410M170 405H1340M240 380H1270M310 355H1200M380 330H1130M450 305H1060M520 280H990"/>
+</g>
+<g filter="url(#glow)" stroke="#00f5a0" stroke-width="2" fill="url(#neon)">
+  <rect x="270" y="244" width="42" height="110"/><rect x="323" y="205" width="34" height="150"/>
+  <rect x="370" y="266" width="48" height="89"/><rect x="435" y="182" width="38" height="173"/>
+  <rect x="492" y="226" width="45" height="129"/><rect x="552" y="150" width="42" height="205"/>
+  <rect x="610" y="235" width="46" height="120"/><rect x="674" y="120" width="48" height="235"/>
+  <rect x="738" y="204" width="38" height="151"/><rect x="795" y="164" width="46" height="191"/>
+  <rect x="860" y="230" width="42" height="125"/><rect x="920" y="138" width="42" height="217"/>
+  <rect x="980" y="215" width="48" height="140"/><rect x="1045" y="178" width="42" height="177"/>
+  <rect x="1105" y="248" width="45" height="107"/>
+</g>
+<g fill="#b9fff0" opacity=".85">
+  <path d="M286 258h8v8h-8zm18 0h-8v8h8zm29-40h7v8h-7zm80-22h7v8h-7zm112 40h8v8h-8zm70-75h8v8h-8zm121-18h8v8h-8zm62 85h8v8h-8zm75-59h8v8h-8zm62-15h8v8h-8zm67 75h8v8h-8zm66-59h8v8h-8z"/>
+</g>
+<g fill="none" stroke="url(#purple)" stroke-width="5" stroke-linejoin="round" filter="url(#glow)" transform="translate(1190 82)">
+  <path d="M18 68L3 8 84 42 153 5 139 70 126 178 78 226 32 177Z"/>
+  <path d="M18 68L78 94 139 70M32 177L78 144 126 178M78 94V144M3 8L78 94 153 5"/>
+  <path d="M39 111l26 8-20 17zM117 111l-26 8 20 17z" fill="#a84dff" stroke="#ff8aff"/>
+  <path d="M65 157l13 9 14-9" stroke="#ff8aff"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="72" y="108" fill="#ffffff" font-size="54" font-weight="700" letter-spacing="1">EMERSON SANTANA</text>
+  <text x="76" y="153" fill="#d7d9e8" font-size="24">QUALITY ASSURANCE  •  SOFTWARE TESTING</text>
+  <text x="76" y="190" fill="#42f5a8" font-size="22" font-weight="700">QA  /  TEST AUTOMATION  /  CONTINUOUS LEARNING</text>
+  <rect x="74" y="220" width="330" height="42" rx="21" fill="#24114a" stroke="#9d5cff"/>
+  <text x="94" y="248" fill="#f0ddff" font-size="18">⌁  Explorando qualidade de software</text>
+  <text x="76" y="420" fill="#8b93ae" font-size="15" letter-spacing="3">INVESTIGATE  •  VALIDATE  •  IMPROVE</text>
+</g>
+<path d="M55 286H1445" stroke="#8e48ff" stroke-opacity=".55"/>
+</svg>
